@@ -1,0 +1,22 @@
+{
+  "name": "northstar-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Northstar Homes Gallery CMS & Email Forms API (Node.js + Express + Supabase + Brevo for Render)",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "hash-password": "node scripts/hash-password.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "busboy": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+.env
+.env.*
+!.env.example
+
+# GoDaddy legacy secrets & build artifacts (never commit)
+api/config.php
+api/uploads/*
+!api/uploads/.htaccess
+!api/uploads/.gitkeep
+*.zip
+.DS_Store
